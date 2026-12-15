@@ -8,8 +8,15 @@ Thành Viên: |Đặng Đức Vinh-24810310455
 
 
 # 2) Chức Năng quản lý của quản trị viên 
+
+-Quản Lý Các Linh Kiện Được Hỗ Trợ Trong Hệ Thống
 <img width="1099" height="769" alt="958205956_1242216525052517_1826787638423020692_n" src="https://github.com/user-attachments/assets/3dd7c29b-9504-4c36-8ce8-940e2e8e4418" />
 
+-Quản Lý Danh Mục Của Các Hãng Linh Kiện 
+<img width="950" height="666" alt="958084549_1690845979484755_5940039607973438101_n" src="https://github.com/user-attachments/assets/22df477c-5f43-4346-a3a9-d671e7d68abc" />
+
+-Quản Lý Và Phân Quyền Các Người Dùng Trong Hệ Thống
+<img width="1053" height="727" alt="958205170_2235093113708439_3971689396194006775_n" src="https://github.com/user-attachments/assets/b1f69511-8b0a-4b37-a59d-2243cd94b3ed" />
 
 # 3) Các Chức Năng Chính của người dùng
 
@@ -23,4 +30,5 @@ Thành Viên: |Đặng Đức Vinh-24810310455
 <img width="1000" height="666" alt="955928597_2747368645719499_2778945510177113419_n" src="https://github.com/user-attachments/assets/7fce1162-0a4f-4f3a-9c2b-132c465072cd" />
 
 -So Sánh Cầu Hình Mẫu Và Cấu Hình Tự Build
-<img width="1093" height="768" alt="957927800_1177262121747763_5870751687705564497_n" src="https://github.com/user-attachments/assets/a6d53895-eaed-4b06-b8e2-4c44f3afd616" />
+<img width="1099" height="764" alt="958418654_2244532613113346_4597526842462453928_n" src="https://github.com/user-attachments/assets/14cc9802-330c-45ed-a012-2b45337f1916" />
+
